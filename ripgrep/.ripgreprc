@@ -38,7 +38,6 @@ hocon:*.{conf}
 --glob=!venv/*
 --glob=!node_modules/*
 --glob=!target/*
---glob=!project/*
 --glob=!*/__pycache__/*
 --glob=!*.class
 --glob=!*.jar
