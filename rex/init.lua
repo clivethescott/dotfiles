@@ -195,8 +195,6 @@ rex.bind("cmd+n", "pane.send_key", { key = "ctrl+n" })
 -- ~/.config/wezterm/wez-keybinds.lua:335
 rex.bind("cmd+.", "pane.send_key", { key = "ctrl+." })
 -- ~/.config/wezterm/wez-keybinds.lua:335
-rex.bind("cmd+/", "pane.send_key", { key = "ctrl+/" })
--- ~/.config/wezterm/wez-keybinds.lua:335
 rex.bind("shift+cmd+6", "pane.send_key", { key = "ctrl+shift+6" })
 -- ~/.config/wezterm/wez-keybinds.lua:335
 rex.bind("shift+cmd+8", "pane.send_key", { key = "ctrl+shift+8" })

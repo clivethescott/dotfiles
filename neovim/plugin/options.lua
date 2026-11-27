@@ -79,7 +79,7 @@ vim.opt.breakindent = true -- Wrapped lines keep their indentation visually
 vim.opt.number = true
 vim.opt.relativenumber = true
 
-vim.opt.cmdheight = 0
+vim.opt.cmdheight = 1
 vim.opt.laststatus = 3 -- Single global statusline instead of one per split
 
 -- Don't show mode change messages
