@@ -13,7 +13,7 @@ return {
       },
       diagnostics = {
         -- Luasnip shortcuts https://github.com/L3MON4D3/LuaSnip/blob/69cb81cf7490666890545fef905d31a414edc15b/lua/luasnip/config.lua#L82-L104
-        globals = { 'vim', 'parse', 's', 'sn', 't', 'f', 'i', 'c', 'fmt', 'rep', 'wezterm' },
+        globals = { 'vim', 'parse', 's', 'sn', 't', 'f', 'i', 'c', 'fmt', 'rep', 'wezterm', 'rex' },
         unusedLocalExcludes = { '_*' },
         disable = { 'missing-fields', 'missing-parameter' },
       },
